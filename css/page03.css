@@ -1,0 +1,53 @@
+/* Вариант 9: шапка и подвал внутри левого блока */
+.scheme { overflow: auto; }
+
+.left, .right {
+    height: 260px;
+    float: left;
+}
+
+.left { width: 73%; }
+
+.right {
+    width: 27%;
+    background-color: var(--bg-blue);
+}
+
+.inner-top {
+    height: 40px;
+    background-color: var(--bg-orange);
+}
+
+.content {
+    height: 184px;
+    background-color: var(--bg-yellow);
+}
+
+.content-inner1, .content-inner2, .content-inner3 {
+    width: var(--content-inner-width);
+    height: var(--content-inner-height);
+    position: relative;
+}
+
+.content-inner1 {
+    left: 5.48%;
+    top: 16px;
+    background-color: var(--bg-orange);
+}
+
+.content-inner2 {
+    left: 22.60%;
+    top: 7px;
+    background-color: var(--bg-raspberry);
+}
+
+.content-inner3 {
+    left: 43.84%;
+    top: -6px;
+    background-color: #c1bfc0;
+}
+
+.inner-bottom {
+    height: 36px;
+    background-color: var(--bg-green);
+}

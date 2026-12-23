@@ -1,0 +1,42 @@
+/* Вариант 8: общие шапка и подвал, два блока в области контента */
+.top {
+    height: 40px;
+    background-color: var(--bg-orange);
+}
+
+.left, .content {
+    float: left;
+    height: 184px;
+}
+
+.left {
+    width: 27%;
+    background-color: var(--bg-blue);
+}
+
+.content {
+    width: 73%;
+    background-color: var(--bg-yellow);
+}
+
+.content-inner1, .content-inner2 {
+    margin-left: 4.11%;
+    width: var(--content-inner-width);
+    height: var(--content-inner-height);
+}
+
+.content-inner1 {
+    margin-top: 15px;
+    background-color: var(--bg-orange);
+}
+
+.content-inner2 {
+    margin-top: 8px;
+    background-color: var(--bg-raspberry);
+}
+
+.bottom {
+    clear: both;
+    height: 36px;
+    background-color: var(--bg-green);
+}
